@@ -9,11 +9,15 @@ Basically behaves similarly to [express](https://expressjs.com/) [middlewares](h
 Make your code much more readable!
 <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_... and small enough to ease unit-testing!_
 
-## Three ways to use:
-
-1. <a href="#basic">Basic Usage</a>
-1. <a href="#simple">Simple Usage</a>
-1. <a href="#factory">Factory Usage</a>
+### Jump to:
+1. How-To?
+    1. <a href="#basic">Basic Usage</a>
+        1. <a href="#arguments">Basic Arguments/Parameters</a>
+    1. <a href="#simple">Simple Usage</a>
+    1. <a href="#factory">Factory Usage</a>
+        1. <a href="#factory-arguments">Factory Arguments/Parameters</a>
+1. <a href="#principles">Principles/Inspiration</a>
+1. <a href="#license">License</a>
 
 ## <a name="basic" />Basic Usage : `require('middleware-chainer')`
 
@@ -80,7 +84,7 @@ Here's the would-be structure of the sample modularized [swagger-generated](http
 
 **Note:** `*.spec.js` being unit tests.
 
-### The `chain` Arguments
+### <a name="arguments" />The `chain` Arguments
 
 `chain`, pertaining to the variable where `require('middleware-chainer')` was assigned in the example above.
 
@@ -151,7 +155,7 @@ module.exports = {
 };
 ```
 
-Constructor arguments are very much the same as the "basic", apart from one omission and two additions:
+<a name="factory-arguments" />Constructor arguments are very much the same as the "basic", apart from one omission and two additions:
 
 | Key | Type/Format | Description | Default | Example |
 | --- | ----------- | ----------- | ------- | ------- |
@@ -159,13 +163,13 @@ Constructor arguments are very much the same as the "basic", apart from one omis
 | `before` | array of functions | middlewares to be put at the **beggining** of the "chain" | - | - |
 | `after` | array of functions | middlewares to be put at the **end** of the "chain" | - | - |
 
-## Principles/Inspiration
+## <a name="principles" />Principles/Inspiration
 
 As described in this Wikipedia [page](https://en.wikipedia.org/wiki/Unit_testing#Description), UNIT TESTING is described: "Intuitively, one can view a unit as the smallest testable part of an application". Therefore, being able to break-apart your application into smallest possible (sensible) modules is BEST!
 
 If you employ/enforce the ideals of "single responsibility" per-class/file/module; [`middleware-chainer`](https://www.npmjs.com/package/middleware-chainer) is an easy go-to.
 
-## 100% Code Coverage
+## <a name="coverage" />100% Code Coverage
 
 See for yourself!
 
@@ -188,7 +192,7 @@ See for yourself!
 1. Expected output:
 <br />![coverage.png](./.readme/coverage.png)
 
-## License
+## <a name="license" />License
 
 ### MIT License
 
