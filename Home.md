@@ -17,6 +17,7 @@ Make your code much more readable!
     1. <a href="#factory">Factory Usage</a>
         1. <a href="#factory-arguments">Factory Arguments/Parameters</a>
 1. <a href="#principles">Principles/Inspiration</a>
+1. <a href="#coverage">100% Code Coverage</a>
 1. <a href="#license">License</a>
 
 ## <a name="basic" />Basic Usage : `require('middleware-chainer')`
