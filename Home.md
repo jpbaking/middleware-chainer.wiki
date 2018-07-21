@@ -1,5 +1,3 @@
-Welcome to the middleware-chainer wiki!
-
 # middleware-chainer-1.0.0
 
 Simplifies Node.js [express](https://expressjs.com/) [middlewares](https://expressjs.com/en/guide/using-middleware.html) modularization.
@@ -11,7 +9,13 @@ Basically behaves similarly to [express](https://expressjs.com/) [middlewares](h
 Make your code much more readable!
 <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_... and small enough to ease unit-testing!_
 
-## Basic Usage : `require('middleware-chainer')`
+## Three ways to use:
+
+1. <a href="#basic">Basic Usage</a>
+1. <a href="#simple">Simple Usage</a>
+1. <a href="#factory">Factory Usage</a>
+
+## <a name="basic" />Basic Usage : `require('middleware-chainer')`
 
 Here we have a simple authentication API endpoints:
 
@@ -96,7 +100,7 @@ Sample output from one of the unit tests with configured `loggers.debug` w/ `con
 
 **Hint**: Given the `loggers.error` has a default (`console.error`); you may opt to "mute" it by setting the value to: `() => undefined`.
 
-## Simple Usage : `require('middleware-chainer/simple')`
+## <a name="simple" />Simple Usage : `require('middleware-chainer/simple')`
 
 ```javascript
 /**
@@ -118,7 +122,7 @@ module.exports = {
 
 No fuss. **Simple... Just middlewares**.
 
-## Factory Usage : `require('middleware-chainer/factory')`
+## <a name="factory" />Factory Usage : `require('middleware-chainer/factory')`
 
 ```javascript
 /**
